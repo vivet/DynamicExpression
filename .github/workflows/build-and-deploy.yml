@@ -8,7 +8,7 @@ on:
       - master 
 env:
   APP_NAME: DynamicExpression
-  VERSION: 11.0.0
+  VERSION: 11.0.1
   NUGET_HOST: https://api.nuget.org/v3/index.json
 jobs:
   build-and-deploy:
